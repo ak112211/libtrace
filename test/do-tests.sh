@@ -352,6 +352,9 @@ do_test ./test-vlan
 echo " * Outermost MPLS label"
 do_test ./test-mpls
 
+echo " * IPv6 extension headers"
+do_test ./test-ip6-ext
+
 echo " * Layer2 Headers"
 do_test ./test-layer2-headers
 
